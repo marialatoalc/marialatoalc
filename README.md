@@ -124,19 +124,6 @@ Configuración de un servidor Linux para permitir su administración remota medi
 
 **Tecnologías:** `Linux` `SSH` `OpenSSH` `Redes`
 
-### 🤖 Fundamentos de Inteligencia Artificial Generativa
-
-Proyecto académico centrado en los fundamentos de la inteligencia artificial generativa y el conocimiento de herramientas relacionadas con esta tecnología.
-
-**Objetivos:**
-- Comprender los fundamentos de la IA generativa.
-- Conocer las posibilidades de los modelos de inteligencia artificial.
-- Explorar herramientas de IA aplicadas al desarrollo.
-- Investigar sus aplicaciones y limitaciones.
-
-**Tecnologías y conceptos:** `Inteligencia Artificial` `IA Generativa` `OpenCode` `LLM`
-
----
 
 ## 📚 Formación y aprendizaje
 
