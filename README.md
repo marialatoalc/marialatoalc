@@ -1,18 +1,18 @@
-🐧 María Latorre | Junior Web Developer
+# 🐧 María Latorre | Junior Web Developer
 
 <div align="center">
 
-💜 Estudiante de 2.º DAW | Desarrollo Web, Sistemas y Tecnología
+### 💜 Estudiante de 2.º DAW | Desarrollo Web, Sistemas y Tecnología
 
 <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="250" alt="Coding animation"/>
 
-Desarrollando conocimientos, creando proyectos y aprendiendo algo nuevo cada día.
+**Apasionada por la tecnología y el desarrollo web**
 
-
-
-
+[![GitHub](https://img.shields.io/badge/GitHub-marialatoalc-181717?style=for-the-badge&logo=github)](https://github.com/marialatoalc)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-María_Latorre-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mar%C3%ADa-latorre/)
 
 </div>
+
 ---
 
 ## 👋 Sobre mí
@@ -124,6 +124,7 @@ Configuración de un servidor Linux para permitir su administración remota medi
 
 **Tecnologías:** `Linux` `SSH` `OpenSSH` `Redes`
 
+---
 
 ## 📚 Formación y aprendizaje
 
@@ -140,18 +141,6 @@ Actualmente estoy ampliando mis conocimientos en:
 
 ---
 
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=marialatoalc&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marialatoalc&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más utilizados"/>
-
-</div>
-
----
-
 ## 🎯 Objetivos profesionales
 
 Mi objetivo es desarrollar una carrera profesional en el sector tecnológico, seguir aprendiendo y adquirir experiencia trabajando en proyectos reales.
@@ -160,7 +149,6 @@ Me gustaría especializarme y crecer profesionalmente en áreas como:
 
 - Desarrollo web.
 - Desarrollo Full Stack.
-- Administración de sistemas.
 - Ciberseguridad.
 - Infraestructura tecnológica e inteligencia artificial.
 
@@ -180,8 +168,6 @@ Estoy abierta a nuevas oportunidades de aprendizaje, prácticas profesionales y 
 
 ---
 
-### 💜 Gracias por visitar mi perfil
-
-*Aprendiendo, desarrollando y construyendo mi camino en el mundo tecnológico.* 🐧
+### 💜 Gracias por visitar mi perfil 💜
 
 </div>
