@@ -2,225 +2,199 @@
 
 <div align="center">
 
-### 💜 Estudiante de DAW | Apasionada por la tecnología y el desarrollo web
+### 💜 Estudiante de 2.º DAW | Desarrollo Web, Sistemas y Tecnología
 
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="250"/>
+<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="250" alt="Coding animation"/>
+
+**Desarrollando conocimientos, creando proyectos y aprendiendo algo nuevo cada día.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-marialatoalc-181717?style=for-the-badge&logo=github)](https://github.com/marialatoalc)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-María_Latorre-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mar%C3%ADa-latorre/)
 
 </div>
 
 ---
 
-# 👋 Sobre mí
+## 👋 Sobre mí
 
-Soy estudiante de **Desarrollo de Aplicaciones Web (DAW)** y me encanta crear proyectos modernos, útiles y visuales.
+Soy estudiante de **Desarrollo de Aplicaciones Web (DAW)**, actualmente en segundo curso, y me apasiona el mundo de la tecnología, la programación y la administración de sistemas.
 
-Actualmente estoy aprendiendo tecnologías backend mientras mejoro mis conocimientos en sistemas, redes y bases de datos.
+Me interesa tanto el desarrollo de aplicaciones web como la configuración de servidores, las redes y la ciberseguridad.
 
-Mi objetivo es convertirme en una desarrolladora **Full Stack** y trabajar en proyectos innovadores relacionados con desarrollo web y ciberseguridad.
+Actualmente estoy ampliando mis conocimientos en diferentes tecnologías mediante proyectos personales, prácticas académicas y experimentación con herramientas de desarrollo.
 
----
-
-# 🛠️ Tecnologías y herramientas
-
-## Desarrollo web
-
-![HTML5](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-purple?style=for-the-badge&logo=php&logoColor=white)
+🎯 Mi objetivo es seguir creciendo como desarrolladora, adquirir experiencia profesional y participar en proyectos tecnológicos reales.
 
 ---
 
-## Lenguajes y scripting
+## 🛠️ Tecnologías y herramientas
 
-![Java](https://img.shields.io/badge/Java-red?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-blue?style=for-the-badge&logo=python&logoColor=yellow)
+### 💻 Desarrollo web y programación
 
----
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+</p>
 
-## Sistemas y contenedores
+### 🗄️ Bases de datos
 
-![Linux](https://img.shields.io/badge/Linux-black?style=for-the-badge&logo=linux&logoColor=yellow)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![SSH](https://img.shields.io/badge/SSH-gray?style=for-the-badge&logo=gnu-bash&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+</p>
 
----
+### 🐧 Sistemas, redes y administración
 
-## Bases de datos y virtualización
+<p>
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+<img src="https://img.shields.io/badge/Linux_Mint-87CF3E?style=for-the-badge&logo=linuxmint&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/SSH-222222?style=for-the-badge&logo=gnubash&logoColor=white"/>
+<img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white"/>
+</p>
 
-![MySQL](https://img.shields.io/badge/MySQL-blue?style=for-the-badge&logo=mysql&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-blueviolet?style=for-the-badge&logo=virtualbox&logoColor=white)
+**Otros conocimientos:**
 
----
+- Administración de usuarios y permisos.
+- Configuración de servicios de red.
+- DNS y DHCP.
+- FTP y SSH.
+- Active Directory.
+- Virtualización y gestión de máquinas virtuales.
+- Administración de servidores Linux.
 
-## Entorno y herramientas
+### ⚙️ Herramientas y tecnologías adicionales
 
-![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-orange?style=for-the-badge&logo=xampp&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white"/>
+<img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white"/>
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
+<img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white"/>
+<img src="https://img.shields.io/badge/XML-0060AC?style=for-the-badge&logo=xml&logoColor=white"/>
+<img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white"/>
+</p>
 
----
-
-# 🚀 Proyectos personales
-
----
-
-## 🛡️ Servidor Pi-hole con Docker
-
-**Estado:** 🟢 Activo
-
-Despliegue de un servidor **Pi-hole** mediante contenedores Docker para el filtrado de publicidad y la gestión centralizada de DNS en la red local.
-
-### Funcionalidades
-- Bloqueo de anuncios y dominios maliciosos
-- Gestión DNS centralizada
-- Despliegue mediante Docker Compose
-- Administración sencilla y portable
-
-### Resultados
-- Reducción del tráfico publicitario en la red local
-- Mejora del control sobre las consultas DNS
-- Infraestructura fácilmente replicable y mantenible
-
-### Tecnologías utilizadas
-`Docker` `Docker Compose` `Linux` `DNS` `Pi-hole`
-
-```bash
-docker compose up -d
-```
-
----
-
-## 🤖 Servidor de IA local con Ollama + Qwen
-
-**Estado:** 🚧 En construcción
-
-Implementación de un entorno de inteligencia artificial local utilizando **Ollama** y modelos **Qwen**, orientado a la ejecución privada de LLMs sobre infraestructura Linux.
-
-### Funcionalidades
-- Ejecución local de modelos LLM
-- Gestión de procesos y recursos del sistema
-- Configuración optimizada del entorno Linux
-- Automatización y pruebas de prompts
-
-### Objetivos
-- Integración con herramientas locales
-- Automatización mediante scripts
-- Exposición futura mediante API web
-- Optimización del rendimiento del servidor
-
-### Tecnologías utilizadas
-`Ollama` `Qwen` `Linux` `Terminal` `LLM`
-
-```bash
-ollama run qwen
-```
+También tengo experiencia trabajando con **APIs REST**, control de versiones y herramientas de desarrollo.
 
 ---
 
-## 🌍 Servidor SSH remoto
+## 🚀 Proyectos destacados
 
-**Estado:** 🟢 Activo
+### 🛡️ Pi-hole con Docker
 
-Configuración de acceso remoto seguro mediante **SSH** para la administración y mantenimiento remoto del servidor Linux.
+<kbd>Activo</kbd>
 
-### Configuraciones realizadas
-- Autenticación mediante claves SSH
-- Gestión de usuarios y permisos
-- Acceso remoto cifrado
-- Administración remota desde terminal
+Implementación de un servidor Pi-hole en un equipo físico mediante Docker Compose, destinado al filtrado de publicidad y a la gestión de consultas DNS en una red local.
 
-### Resultados
-- Acceso remoto seguro dentro de la red local
-- Administración eficiente del servidor
-- Mayor flexibilidad en tareas de mantenimiento
+**Características:**
+- Despliegue mediante Docker Compose.
+- Filtrado de dominios publicitarios.
+- Gestión centralizada de consultas DNS.
+- Administración desde el panel web.
+- Servicio funcionando de forma permanente.
 
-### Tecnologías utilizadas
-`SSH` `Linux` `Redes` `OpenSSH`
+**Tecnologías:** `Docker` `Docker Compose` `Linux` `DNS` `Pi-hole`
 
-```bash
-ssh usuario@192.168.0.1
-```
+### 🔐 Servidor Linux con SSH
 
----
+<kbd>Activo</kbd>
 
-## ⚡ Sistema Wake-on-LAN y Remote Control
+Configuración de un servidor Linux para permitir su administración remota mediante SSH, utilizando autenticación por claves y gestión de usuarios.
 
-**Estado:** 🚧 En construcción
+**Características:**
+- Configuración de OpenSSH.
+- Autenticación mediante claves SSH.
+- Gestión de usuarios y permisos.
+- Administración remota del servidor.
+- Acceso desde fuera de la red local.
 
-Sistema orientado a la administración remota del servidor mediante tecnologías **Wake-on-LAN**, facilitando el encendido y control del equipo desde cualquier ubicación.
+**Tecnologías:** `Linux` `SSH` `OpenSSH` `Redes`
 
-### Objetivos del proyecto
-- Encendido remoto mediante Wake-on-LAN
-- Automatización de tareas administrativas
-- Gestión remota del sistema
-- Integración futura con panel web de control
+### 🤖 Fundamentos de Inteligencia Artificial Generativa
 
-### Próximas implementaciones
-- Dashboard web
-- Control remoto desde móvil
-- Scripts automáticos de mantenimiento
-- Integración con notificaciones
+Proyecto académico centrado en los fundamentos de la inteligencia artificial generativa y el conocimiento de herramientas relacionadas con esta tecnología.
 
-### Tecnologías utilizadas
-`Wake-on-LAN` `Linux` `SSH`
+**Objetivos:**
+- Comprender los fundamentos de la IA generativa.
+- Conocer las posibilidades de los modelos de inteligencia artificial.
+- Explorar herramientas de IA aplicadas al desarrollo.
+- Investigar sus aplicaciones y limitaciones.
 
-```bash
-wakeonlan XX:XX:XX:XX:XX:XX
-```
+**Tecnologías y conceptos:** `Inteligencia Artificial` `IA Generativa` `OpenCode` `LLM`
 
 ---
 
-## 🤖 Sistema de monitorización con Telegram Bot
+## 📚 Formación y aprendizaje
 
-**Estado:** 🚧 En construcción
+Actualmente estoy ampliando mis conocimientos en:
 
-Sistema centralizado de monitorización para servidores Linux y contenedores Docker mediante un bot de **Telegram**, diseñado para supervisar servicios críticos y enviar alertas automáticas en tiempo real.
-
-### Funcionalidades
-- Monitorización de CPU, RAM y almacenamiento
-- Supervisión del estado de contenedores Docker
-- Alertas automáticas ante fallos o caídas
-- Ejecución continua como servicio del sistema
-- Notificaciones en tiempo real mediante Telegram
-
-### Ejemplos de alertas
-- CPU alta detectada: `92%`
-- Uso elevado de RAM: `87%`
-- Contenedor detenido: `pihole`
-- Reinicio automático de servicio: `ollama`
-
-### Próximas implementaciones
-- Panel web de métricas
-- Histórico de eventos y logs
-- Reinicio automático de contenedores
-- Integración con más servicios
-
-### Tecnologías utilizadas
-`Python` `Docker` `Docker SDK` `psutil` `Linux` `Telegram Bot API`
+- Desarrollo de aplicaciones web Full Stack.
+- Programación backend y frontend.
+- Diseño y gestión de bases de datos.
+- Administración de sistemas Linux.
+- Redes y servicios de infraestructura.
+- Ciberseguridad.
+- Inteligencia artificial generativa.
+- Automatización mediante scripts.
 
 ---
 
-# 🌟 Objetivo profesional
-
-Me gustaría trabajar en una empresa tecnológica donde pueda crecer como desarrolladora y participar en proyectos reales relacionados con:
-
-- Desarrollo web
-- Ciberseguridad
-- Aplicaciones modernas y accesibles
-
----
-
-# 📫 Contacto
-
-📧 marialatoalc@gmail.com
-💼 linkedin.com/in/maría-latorre  
-🐙 github.com/marialatoalc  
-
----
+## 📊 Estadísticas de GitHub
 
 <div align="center">
 
-### 💜 Gracias por visitar mi perfil 💜
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=marialatoalc&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marialatoalc&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más utilizados"/>
+
+</div>
+
+---
+
+## 🎯 Objetivos profesionales
+
+Mi objetivo es desarrollar una carrera profesional en el sector tecnológico, seguir aprendiendo y adquirir experiencia trabajando en proyectos reales.
+
+Me gustaría especializarme y crecer profesionalmente en áreas como:
+
+- Desarrollo web.
+- Desarrollo Full Stack.
+- Administración de sistemas.
+- Ciberseguridad.
+- Infraestructura tecnológica e inteligencia artificial.
+
+Estoy abierta a nuevas oportunidades de aprendizaje, prácticas profesionales y colaboración en proyectos tecnológicos.
+
+---
+
+## 📫 Contacto
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-marialatoalc-181717?style=for-the-badge&logo=github)](https://github.com/marialatoalc)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-María_Latorre-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mar%C3%ADa-latorre/)
+
+📧 **marialatoalc@gmail.com**
+
+---
+
+### 💜 Gracias por visitar mi perfil
+
+*Aprendiendo, desarrollando y construyendo mi camino en el mundo tecnológico.* 🐧
 
 </div>
