@@ -1,18 +1,16 @@
-# 🐧 María Latorre | Junior Web Developer
+🐧 María Latorre | Junior Web Developer
 
 <div align="center">
 
-### 💜 Estudiante de 2.º DAW | Desarrollo Web, Sistemas y Tecnología
+💜 Estudiante de 2.º DAW | Desarrollo Web, Sistemas y Tecnología
 
 <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="250" alt="Coding animation"/>
 
-**Desarrollando conocimientos, creando proyectos y aprendiendo algo nuevo cada día.**
+Desarrollando conocimientos, creando proyectos y aprendiendo algo nuevo cada día.
 
-[![GitHub](https://img.shields.io/badge/GitHub-marialatoalc-181717?style=for-the-badge&logo=github)](https://github.com/marialatoalc)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-María_Latorre-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mar%C3%ADa-latorre/)
+
 
 </div>
-
 ---
 
 ## 👋 Sobre mí
